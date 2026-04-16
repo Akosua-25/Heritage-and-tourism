@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ghana Patriotism Quiz</title>
+    <link rel="stylesheet" href="quiz.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"/>
+    <link rel="shortcut icon" href="images/ministry_of_information_logo-removebg-preview (1).png" type="image/x-icon">
+</head>
+<body>
+    <header>
+        <div class="logo"><span class="logo-icon"><span class="green-band"></span><span class="star"></span></span> <a href="index.html"><span class="logo-text"><span class="ghana-text">GHANA's</span> <span class="heritage-text">HERITAGE</span></span></a></div>
+        <nav class="nav-menu">
+            <ul class="links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="heritage.html">Heritage</a></li>
+                <li><a href="landmarks.html">Landmarks</a></li>
+                <li><a href="civic.html">Civic Duty</a></li>
+                <li><a href="diaspora.html">Diaspora</a></li>
+                <li><a href="quiz.html">Quiz</a></li>
+            </ul>
+        </nav>
+        <div class="header-actions">
+            <button class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <div class="mobile-menu">
+        <a href="index.html">Home</a>
+        <a href="heritage.html">Heritage</a>
+        <a href="landmarks.html">Landmarks</a>
+        <a href="civic.html">Civic Duty</a>
+        <a href="diaspora.html">Diaspora</a>
+        <a href="quiz.html">Quiz</a>
+    </div>
+
+    <main>
+        <!-- Welcome Screen -->
+        <section class="welcome-screen" id="welcome">
+            <div class="welcome-content">
+                <div class="quiz-icon">🇬🇭</div>
+                <h1>Ghana Patriotism Quiz</h1>
+                <p>Test your knowledge about Ghana's heritage, landmarks, and how patriotism connects to our culture!</p>
+                <div class="quiz-info">
+                    <div class="info-box">
+                        <span class="info-icon">❓</span>
+                        <span>10 Questions</span>
+                    </div>
+                    <div class="info-box">
+                        <span class="info-icon">⏱️</span>
+                        <span>No Time Limit</span>
+                    </div>
+                    <div class="info-box">
+                        <span class="info-icon">🏆</span>
+                        <span>Fun & Educational</span>
+                    </div>
+                </div>
+                <button class="start-btn" onclick="startQuiz()">Start Quiz</button>
+            </div>
+        </section>
+
+        <!-- Quiz Screen -->
+        <section class="quiz-screen" id="quiz">
+            <div class="quiz-header">
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progress"></div>
+                </div>
+                <div class="quiz-stats">
+                    <span class="question-counter">Question <span id="currentQ">1</span>/<span id="totalQ">10</span></span>
+                    <span class="score-display">Score: <span id="score">0</span></span>
+                </div>
+            </div>
+
+            <div class="quiz-content">
+                <div class="question-box">
+                    <h2 id="questionText">Question goes here</h2>
+                </div>
+
+                <div class="options-grid" id="optionsContainer">
+                    <!-- Options will be inserted here -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Result Screen -->
+        <section class="result-screen" id="result">
+            <div class="result-content">
+                <div class="trophy-icon" id="trophy">🏆</div>
+                <h2>Quiz Complete!</h2>
+                <div class="result-score">
+                    <span class="final-score" id="finalScore">0</span>
+                    <span class="total-possible">/ 10</span>
+                </div>
+                <p class="result-message" id="resultMessage">Message goes here</p>
+                
+                <div class="result-details">
+                    <div class="detail-item correct">
+                        <span class="detail-icon">✓</span>
+                        <span>Correct: <span id="correctCount">0</span></span>
+                    </div>
+                    <div class="detail-item wrong">
+                        <span class="detail-icon">✗</span>
+                        <span>Wrong: <span id="wrongCount">0</span></span>
+                    </div>
+                </div>
+
+                <div class="result-actions">
+                    <button class="retry-btn" onclick="retryQuiz()">Try Again</button>
+                    <button class="share-btn" onclick="shareResult()">Share Result</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>DI BTEC</h3>
+                <p>Promoting Ghanaian culture and heritage through education and preservation of our rich traditions.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="heritage.html">Heritage</a></li>
+                    <li><a href="landmarks.html">Landmarks</a></li>
+                    <li><a href="civic.html">Civic Duty</a></li>
+                    <li><a href="diaspora.html">Diaspora</a></li>
+                    <li><a href="quiz.html">Quiz</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Connect</h4>
+                <div class="social-links">
+                   
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 DI BTEC - Ghanaian Heritage Project. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="quiz.js"></script>
+</body>
+</html>
